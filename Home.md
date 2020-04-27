@@ -22,7 +22,7 @@ Keanu Williams
   * You can reach Keanu Williams via his Email: kwill30@hawaii.edu
  
 # User Guide
-## How to Use calendarG
+# How to Use calendarG
 
     1. When you first go to the site, user will be greeted by the landing page that explains what calendarG does, as shown above.
     2. The user can create an account, or log in if they don't have one.
