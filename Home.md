@@ -23,18 +23,19 @@ Keanu Williams
  
 # User Guide
 ## How to Use calendarG
+
     1. When you first go to the site, user will be greeted by the landing page that explains what calendarG does, as shown above.
     2. The user can create an account, or log in if they don't have one.
 ![](https://cdn.discordapp.com/attachments/629969975653826561/704221412180885535/signup.png)
     3. After creating the account, an email verification will get sent to the user's email.
-https://cdn.discordapp.com/attachments/629969975653826561/704221407177080893/email_validation.png
+![](https://cdn.discordapp.com/attachments/629969975653826561/704221407177080893/email_validation.png)
     4. The user must click the link provided in the email to verify their email address.
     5. After the account has been verified, the user's home page will show a blank calendar.
-https://cdn.discordapp.com/attachments/629969975653826561/704221414139625502/userhome.png
+![](https://cdn.discordapp.com/attachments/629969975653826561/704221414139625502/userhome.png)
     6. The user will be able to add and edit events.
     7. To access account settings, users can click on their name on the top right corner and click "Settings"
     8. In settings, the user can change their username and password, and change the notification options.
-https://cdn.discordapp.com/attachments/629969975653826561/704221402563084367/accountsettings.png
+![](https://cdn.discordapp.com/attachments/629969975653826561/704221402563084367/accountsettings.png)
     9. When they're done using the app, they can sign out, and they will be redirected to the landing page.
 
 ## Disclaimer
