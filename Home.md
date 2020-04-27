@@ -9,6 +9,7 @@
 calendarG is a Meteor application seeking to assist students with managing their homework assignments as well as other important matters, such as projects, tests and quizzes. Using this application, Students will be able to utilize the functions provided such as adding, viewing, editing and removing lists of things that they need to do. Students will also get reminders every so often to stay on track and not miss a single deadline. 
 
 When you come to the site, you are greeted by the following landing page:
+![](https://cdn.discordapp.com/attachments/629969975653826561/704221409794064404/landing.png)
 
 # Contact Us
 Sophia Kim
@@ -22,13 +23,19 @@ Keanu Williams
  
 # User Guide
 ## How to Use calendarG
-If the logged-in user is not defined as an admin, then she/he doesn't have much authority in the UH-Clubr application. However, if the logged-in user is defined as an admin, then he or she may be able to edit, delete or add depending on their level of authority. Currently, the master admin (the admin that is in charge of the web application) is able to add and edit the clubs following required fields defined in the ClubSchema:
-
-If the logged-in user is defined as a club admin, then he or she is able to edit the club that they're responsible for:
-
-The club admins are given authority via the owner field of each club.
-
-If the logged-in user is neither a club or a master admin, he or she is still able to view clubs that focus on specific interest areas or edit their profile page:
+    1. When you first go to the site, user will be greeted by the landing page that explains what calendarG does, as shown above.
+    2. The user can create an account, or log in if they don't have one.
+![](https://cdn.discordapp.com/attachments/629969975653826561/704221412180885535/signup.png)
+    3. After creating the account, an email verification will get sent to the user's email.
+https://cdn.discordapp.com/attachments/629969975653826561/704221407177080893/email_validation.png
+    4. The user must click the link provided in the email to verify their email address.
+    5. After the account has been verified, the user's home page will show a blank calendar.
+https://cdn.discordapp.com/attachments/629969975653826561/704221414139625502/userhome.png
+    6. The user will be able to add and edit events.
+    7. To access account settings, users can click on their name on the top right corner and click "Settings"
+    8. In settings, the user can change their username and password, and change the notification options.
+https://cdn.discordapp.com/attachments/629969975653826561/704221402563084367/accountsettings.png
+    9. When they're done using the app, they can sign out, and they will be redirected to the landing page.
 
 ## Disclaimer
 The material and information contained on this website is for general information purposes only. You should not rely upon the material or information on the website as a basis for making any business, legal or any other decisions.
