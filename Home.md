@@ -12,13 +12,13 @@ When you come to the site, you are greeted by the following landing page:
 
 # Contact Us
 Sophia Kim
-  * [Email](sophiak8@hawaii.edu)
+  * You can reach Sophia Kim via her Email: sophiak8@hawaii.edu
 
 Jeff Suen
-  * [Email](sj39@hawaii.edu)
+  * You can reach Jeff Suen via his Email: sj39@hawaii.edu
 
 Keanu Williams
-  * [Email](kwill30@hawaii.edu)
+  * You can reach Keanu Williams via his Email: kwill30@hawaii.edu
  
 # User Guide
 
